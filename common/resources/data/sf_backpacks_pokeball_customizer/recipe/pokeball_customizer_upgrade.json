@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "U"
+  ],
+  "key": {
+    "S": {
+      "item": "fireworkcapsules:capsule_station"
+    },
+    "U": {
+      "item": "sophisticatedbackpacks:upgrade_base"
+    }
+  },
+  "result": {
+    "id": "sf_backpacks_pokeball_customizer:pokeball_customizer_upgrade",
+    "count": 1
+  }
+}
