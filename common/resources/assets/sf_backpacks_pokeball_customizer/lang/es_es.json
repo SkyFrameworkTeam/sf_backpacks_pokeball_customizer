@@ -1,0 +1,7 @@
+{
+  "item.sf_backpacks_pokeball_customizer.pokeball_customizer_upgrade": "Mejora de personalizar Poké Balls",
+  "item.sf_backpacks_pokeball_customizer.pokeball_customizer_upgrade.tooltip": "Una Capsule Station dentro de la mochila: pon o quita Ball Capsules a tu equipo.",
+  "gui.sf_backpacks_pokeball_customizer.tab": "Cápsulas",
+  "gui.sf_backpacks_pokeball_customizer.tab.tooltip": "Ball Capsules de tu equipo",
+  "gui.sf_backpacks_pokeball_customizer.empty_slot": "Sin Pokémon en este hueco"
+}

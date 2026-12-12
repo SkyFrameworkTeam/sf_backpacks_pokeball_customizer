@@ -1,0 +1,7 @@
+{
+  "item.sf_backpacks_pokeball_customizer.pokeball_customizer_upgrade": "Poké Ball Customizer Upgrade",
+  "item.sf_backpacks_pokeball_customizer.pokeball_customizer_upgrade.tooltip": "A Capsule Station inside your backpack: equip or remove Ball Capsules on your party.",
+  "gui.sf_backpacks_pokeball_customizer.tab": "Capsules",
+  "gui.sf_backpacks_pokeball_customizer.tab.tooltip": "Your party's Ball Capsules",
+  "gui.sf_backpacks_pokeball_customizer.empty_slot": "No Pokémon in this slot"
+}
