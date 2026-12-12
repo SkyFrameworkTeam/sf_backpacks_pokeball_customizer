@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sf_backpacks_pokeball_customizer:item/pokeball_customizer_upgrade"
+  }
+}
